@@ -1,0 +1,16 @@
+```python
+import random
+
+students = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+grades = {'Alice': random.randint(1, 10), 'Bob': random.randint(1, 10), 'Charlie': random.randint(1, 10), 'David': random.randint(1, 10), 'Eve': random.randint(1, 10)}
+
+passed_students = [student for student, grade in grades.items() if grade >= 5]
+
+print("Students and their grades:")
+for student, grade in grades.items():
+    print(f"{student}: {grade}")
+
+print("Students who passed the course:")
+for student in passed_students:
+    print(student)
+```
